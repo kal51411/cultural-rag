@@ -1,4 +1,5 @@
 "use client";
+import { getApiUrl } from "@/lib/api";
 
 import React, { useState, useEffect } from "react";
 import { 
@@ -21,7 +22,7 @@ export default function CounterfactualPage() {
   const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
-    fetch("/api/counterfactual/catalog")
+    fetch(getApiUrl("/api/counterfactual/catalog"))
       .then((res) => res.json())
       .then((json) => {
         setPairs(json.pairs || []);
@@ -39,7 +40,7 @@ export default function CounterfactualPage() {
     setLoading(true);
     setError(null);
     try {
-      const res = await fetch("/api/counterfactual/run", {
+      const res = await fetch(getApiUrl("/api/counterfactual/run"), {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ pair_id: selectedPairId }),

@@ -1,4 +1,5 @@
 "use client";
+import { getApiUrl } from "@/lib/api";
 
 import React, { useState, useEffect } from "react";
 import { 
@@ -24,7 +25,7 @@ export default function KnowledgeBasePage() {
 
   const fetchCollections = () => {
     setLoading(true);
-    fetch("/api/knowledge/collections")
+    fetch(getApiUrl("/api/knowledge/collections"))
       .then((res) => res.json())
       .then((json) => {
         setData(json);
@@ -44,7 +45,7 @@ export default function KnowledgeBasePage() {
     if (!testQuery.trim()) return;
     setTesting(true);
     try {
-      const res = await fetch("/api/knowledge/query-test", {
+      const res = await fetch(getApiUrl("/api/knowledge/query-test"), {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ query: testQuery, top_k: 4 }),
@@ -62,7 +63,7 @@ export default function KnowledgeBasePage() {
     setReindexing(true);
     setMessage(null);
     try {
-      const res = await fetch("/api/knowledge/reindex", { method: "POST" });
+      const res = await fetch(getApiUrl("/api/knowledge/reindex"), { method: "POST" });
       const json = await res.json();
       setMessage(`Re-indexing complete: ${json.result?.total_chunks_created || 0} chunks indexed.`);
       fetchCollections();

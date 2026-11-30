@@ -1,4 +1,5 @@
 "use client";
+import { getApiUrl } from "@/lib/api";
 
 import React, { useEffect, useState } from "react";
 import Link from "next/link";
@@ -20,7 +21,7 @@ export default function OverviewPage() {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    fetch("/api/overview")
+    fetch(getApiUrl("/api/overview"))
       .then((res) => res.json())
       .then((json) => {
         setData(json);

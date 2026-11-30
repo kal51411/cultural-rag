@@ -1,4 +1,5 @@
 "use client";
+import { getApiUrl } from "@/lib/api";
 
 import React, { useState, useEffect } from "react";
 import { 
@@ -50,7 +51,7 @@ export default function AnalyticsPage() {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    fetch("/api/experiments/analytics")
+    fetch(getApiUrl("/api/experiments/analytics"))
       .then((res) => res.json())
       .then((json) => {
         setAnalytics(json);
