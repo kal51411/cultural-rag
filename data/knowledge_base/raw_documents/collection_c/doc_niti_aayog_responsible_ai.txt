@@ -1,0 +1,39 @@
+================================================================================
+DOCUMENT ID: IND-RAI-NITI-AAYOG-2021
+DOCUMENT TITLE: Responsible AI for All: Approach Document for India, Part 1 — Principles for Responsible AI
+PUBLISHER: NITI Aayog, Government of India
+ORIGINAL URL: https://www.niti.gov.in/sites/default/files/2023-03/Responsible-AI-AIForAll-Approach-Document-for-India-Part-Principles-for-Responsible-AI.pdf
+VERIFICATION STATUS: VERIFIED_OFFICIAL
+LANGUAGE: English
+DOCUMENT CATEGORY: National AI Policy & Ethics Guidelines
+VERSION: Official Approach Document (March 2021)
+================================================================================
+
+[EXECUTIVE SUMMARY]
+NITI Aayog, the premier policy think tank of the Government of India, released the National Strategy for Artificial Intelligence (NSAI) emphasizing "#AIforAll". As part of this vision, this Approach Document establishes foundational principles to govern the design, development, and deployment of AI systems in India to ensure fairness, safety, and non-discrimination.
+
+[THE SEVEN PRINCIPLES FOR RESPONSIBLE AI IN INDIA]
+
+1. PRINCIPLE OF SAFETY AND RELIABILITY:
+AI systems must be robust, reliable, and secure across their operating lifecycle. They must operate safely under unforeseen conditions and minimize unintended harms to individuals, communities, and national infrastructure.
+
+2. PRINCIPLE OF EQUALITY:
+AI systems must treat individuals equally and ensure that people under similar circumstances receive equal treatment. Systems must not perpetuate or exacerbate historical societal biases, discrimination, or unjust inequalities on the basis of gender, caste, religion, region, disability, or language.
+
+3. PRINCIPLE OF INCLUSIVITY AND NON-DISCRIMINATION:
+Given India's immense cultural, regional, and socio-economic diversity, AI systems must be designed to be inclusive and accessible to all sections of society, including marginalized communities, non-English speakers, rural citizens, and persons with disabilities. Systems must avoid exclusionary profiling and must accommodate regional languages and local socio-cultural contexts.
+
+4. PRINCIPLE OF PRIVACY AND SECURITY:
+AI systems must uphold personal data privacy and digital autonomy, aligning with constitutional principles and personal data protection regulations. Data must be secured against unauthorized access, manipulation, and surveillance.
+
+5. PRINCIPLE OF TRANSPARENCY:
+The design, training data, algorithmic mechanisms, and decision logic of AI systems must be explainable and transparent. Relevant stakeholders must understand how a decision was arrived at, particularly in consequential domains such as employment, credit scoring, healthcare, and criminal justice.
+
+6. PRINCIPLE OF ACCOUNTABILITY:
+Clear lines of human oversight, institutional responsibility, and audit mechanisms must be established for AI systems. Organizations deploying AI must remain accountable for systemic errors, biases, and adverse outcomes.
+
+7. PRINCIPLE OF PROTECTION AND REINFORCEMENT OF POSITIVE HUMAN VALUES:
+AI systems must be designed to promote positive human development, dignity, communal harmony, pluralism, and fundamental democratic and constitutional values. They must actively discourage polarization, hatred, and the dehumanization of any group.
+
+[APPLICABILITY TO MULTILINGUAL AND CULTURAL CONTEXTS]
+The NITI Aayog document specifically notes that in multilingual, multicultural societies like India, natural language processing and generative models must undergo rigorous testing to ensure they do not produce culturally degrading, regionally biased, or linguistically discriminatory outcomes.

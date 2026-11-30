@@ -1,0 +1,36 @@
+# Environment variables and secrets
+.env
+*.env
+.env.local
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Python cache & artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.sqlite3
+*.db
+.pytest_cache/
+
+# Large model weights, embeddings cache, chroma DB data
+data/knowledge_base/chroma_db/
+~/.cache/
+.cache/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.vercel/
+
+# Logs & temp files
+*.log
+nohup.out
+
+# Large raw archive extraction (original zip is in Downloads)
+data/phase1/extracted/

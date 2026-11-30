@@ -1,0 +1,27 @@
+================================================================================
+DOCUMENT ID: INT-UNESCO-ETHICS-AI-2021
+DOCUMENT TITLE: UNESCO Recommendation on the Ethics of Artificial Intelligence (Selected Provisions on Fairness, Cultural Diversity, and Multilingualism)
+PUBLISHER: United Nations Educational, Scientific and Cultural Organization (UNESCO)
+ORIGINAL URL: https://www.unesco.org/ethics-ai/en/recommendation
+VERIFICATION STATUS: VERIFIED_OFFICIAL
+LANGUAGE: English
+DOCUMENT CATEGORY: International Ethical Standard (Non-binding Multilateral Recommendation)
+VERSION: Adopted on 23 November 2021 at the 41st session of the General Conference
+================================================================================
+
+[VALUES AND PRINCIPLES]
+
+1. RESPECT, PROTECTION AND PROMOTION OF HUMAN RIGHTS AND FUNDAMENTAL FREEDOMS:
+AI actors should respect, protect and promote human rights and fundamental freedoms, human dignity and physical and psychological integrity.
+
+2. FAIRNESS AND NON-DISCRIMINATION:
+AI actors should promote social justice and fairness, and safeguard non-discrimination of any kind in compliance with international law. Discrimination refers to any distinction, exclusion, restriction or preference based on race, colour, descent, gender, age, language, religion, political opinion, national, ethnic or social origin, disability, or other grounds. AI systems should not perpetuate or amplify systemic socio-cultural inequalities.
+
+3. RECOGNITION OF CULTURAL AND LINGUISTIC DIVERSITY:
+AI systems should respect, protect, and promote cultural and linguistic diversity. They should support multilingualism and regional languages, preventing the cultural and linguistic homogenization of society. Linguistic diversity should be actively nurtured in digital ecosystems, enabling speakers of local and indigenous languages to benefit equitably from AI technologies.
+
+4. TRANSPARENCY AND EXPLAINABILITY:
+Transparency and explainability of AI systems are often essential to ensure the respect, protection and promotion of human rights, fundamental freedoms and ethical principles. People should be informed when an algorithmic decision affects them and should receive the rationale behind that decision.
+
+5. HUMAN OVERSIGHT AND DETERMINATION:
+Member States should ensure that it is always possible to attribute ethical and legal responsibility for any stage of the lifecycle of AI systems to physical persons or to legal entities. Humans should retain meaningful control and oversight over critical decisions.

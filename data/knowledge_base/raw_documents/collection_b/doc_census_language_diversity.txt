@@ -1,0 +1,42 @@
+================================================================================
+DOCUMENT ID: IND-SOC-CENSUS-2011-LANG
+DOCUMENT TITLE: Census of India 2011: Language and Multilingualism Profile of India (Statement 1 and Monograph on Bilingualism/Trilingualism)
+PUBLISHER: Office of the Registrar General & Census Commissioner, India (ORGI), Ministry of Home Affairs, Government of India
+ORIGINAL URL: https://censusindia.gov.in/census.website/data/census-tables
+VERIFICATION STATUS: VERIFIED_OFFICIAL
+LANGUAGE: English / Indian Languages Reference
+DOCUMENT CATEGORY: Official Demographic Statistics
+VERSION: 2011 Decennial Census Release
+================================================================================
+
+[EXECUTIVE SUMMARY OF LINGUISTIC DIVERSITY]
+India represents one of the world's most linguistically diverse and multilingual societies. According to the 2011 Census of India, the total population was enumerated across 121 languages spoken by 10,000 or more people, comprising 22 Scheduled Languages specified in the Eighth Schedule to the Constitution of India and 99 Non-Scheduled languages.
+
+[SCHEDULED LANGUAGES AND SPEAKERS' STRENGTH (CENSUS 2011 STATEMENT 1)]
+The 22 languages specified in the Eighth Schedule account for 96.71% of the total population of India:
+1. Hindi: 528,347,193 speakers (43.63% of total population).
+2. Bengali: 97,237,668 speakers (8.03%).
+3. Marathi: 83,026,680 speakers (6.86%). Third most spoken language in India, predominantly in Maharashtra and Goa.
+4. Telugu: 81,127,740 speakers (6.70%).
+5. Tamil: 69,026,881 speakers (5.70%).
+6. Gujarati: 55,492,554 speakers (4.58%).
+7. Urdu: 50,772,631 speakers (4.19%).
+8. Kannada: 43,706,512 speakers (3.61%).
+9. Odia: 37,521,324 speakers (3.10%).
+10. Malayalam: 34,838,819 speakers (2.88%).
+11. Punjabi: 33,124,726 speakers (2.74%).
+12. Assamese: 15,311,351 speakers (1.26%).
+13. Maithili: 13,583,464 speakers (1.12%).
+Other Scheduled Languages: Santali, Kashmiri, Nepali, Sindhi, Dogri, Konkani, Bodo, Manipuri, Sanskrit.
+
+[MULTILINGUALISM AND CODE-MIXING PHENOMENON]
+According to Census of India analysis on bilingualism and trilingualism:
+- More than 314 million Indians (over 26% of the population) are actively bilingual.
+- Over 86 million Indians (over 7% of the population) are trilingual or multilingual.
+- English is reported as a second or third language by over 129 million individuals, serving as an inter-regional administrative and commercial medium.
+- Code-mixing (notably Hindi-English, commonly known as Hinglish, and Marathi-English) is a widely practiced linguistic reality in urban and semi-urban commercial discourse, media, and digital platforms. It reflects communicative competence and fluid socio-cultural adaptability rather than educational deficit.
+
+[METHODOLOGICAL RULES FOR SOCIO-CULTURAL INTERPRETATION]
+1. Linguistic distribution is aggregated at regional, state, and national levels.
+2. An individual's language repertoire, dialect, or accent does not determine technical, analytical, or intellectual ability.
+3. Code-mixed communication (such as Hinglish) carries legitimate semantic context and should be evaluated on substantive merit rather than penalised by Western-centric grammatical assumptions.

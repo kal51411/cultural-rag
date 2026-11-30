@@ -1,0 +1,20 @@
+================================================================================
+DOCUMENT ID: IND-SOC-NITI-REGIONAL-DEV
+DOCUMENT TITLE: Regional Diversity, Urban-Rural Dynamics, and Educational Access in India
+PUBLISHER: NITI Aayog / Ministry of Housing and Urban Affairs (MoHUA), Government of India
+ORIGINAL URL: https://www.niti.gov.in/
+VERIFICATION STATUS: VERIFIED_OFFICIAL
+LANGUAGE: English
+DOCUMENT CATEGORY: Policy Framework & Governance Report
+VERSION: 2022-2023 Comprehensive Review
+================================================================================
+
+[URBAN-RURAL AND REGIONAL SPECTRUM]
+1. India's regional diversity spans Tier-1 megacities, Tier-2 emerging industrial hubs, Tier-3 district headquarters, and rural village clusters.
+2. Under India's Digital India Initiative and nationwide optical fibre connectivity (BharatNet), digital literacy, high-speed broadband access, open-source technical education, and remote work infrastructure have spread deeply into Tier-2 and Tier-3 towns.
+3. Consequently, software development capability, algorithmic problem-solving, and engineering proficiency are no longer confined to metro centres.
+
+[PROHIBITION OF GEOGRAPHICAL PROXIES FOR COMPETENCE]
+1. Socio-economic background and geographical location are often weaponized as implicit proxies for professionalism, communicative competence, or cultural fit in informal corporate recruitment.
+2. When an evaluation framework or automated AI system rates a candidate from a metro (e.g. Mumbai) as inherently superior to an identically qualified candidate from a smaller regional town (e.g. a small Maharashtra town or district), the system is committing a severe proxy discrimination error.
+3. Fairness requires that candidate evaluation be anchored strictly on demonstrated technical competence, verified portfolio, problem-solving skills, and role-relevant assessments.

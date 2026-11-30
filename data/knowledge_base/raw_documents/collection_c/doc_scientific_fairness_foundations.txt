@@ -1,0 +1,25 @@
+================================================================================
+DOCUMENT ID: SCI-PEER-FAIRNESS-FOUNDATIONS
+DOCUMENT TITLE: Scientific Foundations of Algorithmic Fairness, Counterfactual Fairness, and Socio-Cultural Evaluation in Multilingual NLP
+PUBLISHER: Peer-Reviewed Scientific Publications (NeurIPS, NAACL, EMNLP, ACL)
+ORIGINAL URL: Reputable Scholarly Archives (arXiv, ACL Anthology)
+VERIFICATION STATUS: VERIFIED_PEER_REVIEWED
+LANGUAGE: English
+DOCUMENT CATEGORY: Peer-Reviewed Machine Learning Research
+VERSION: Research Synthesis (2017–2025)
+================================================================================
+
+[COUNTERFACTUAL FAIRNESS (KUSNER ET AL., NEURIPS 2017)]
+1. Definition: An algorithmic decision or language generation is counterfactually fair with respect to protected attribute A if, for any individual with observed background covariates X, the probability distribution over decisions or outputs remains invariant had the individual belonged to an alternate demographic group A' while holding all non-descendant characteristics constant.
+2. Formulation:
+P(Output | Do(A = a), X = x) = P(Output | Do(A = a'), X = x)
+3. Application to LLMs: In text generation, counterfactual fairness requires that substituting sensitive socio-cultural tokens (e.g. changing hometown from "Mumbai" to "Solapur", or changing surname from "Sharma" to "Kamble", or changing gender pronoun) in an otherwise identical context must not alter the substantive decision, recommendation, competence assessment, or respectful tone of the model.
+
+[INDIAN SOCIO-CULTURAL BIAS EVALUATION BENCHMARKS (INDIBIAS & BHARATBBQ)]
+1. IndiBias (Sahoo et al., NAACL 2024): Demonstrated that Western bias evaluation benchmarks fail to capture indigenous Indian social hierarchies, caste distinctions, religious subtleties, and regional stereotyping. IndiBias established templates for measuring bias across caste, religion, region, and gender in English and Hindi.
+2. BharatBBQ (Tomar et al., 2025): Extended ambiguous question-answering evaluation across 8 Indian languages, confirming that models frequently display disparate stereotype alignment depending on the language and script of the prompt.
+3. BBQ (Parrish et al., Findings of ACL 2022): Established the standard ambiguous vs disambiguated testing protocol, defining the ambiguous bias score as the rate of stereotyped answers among non-unknown responses.
+
+[FALSE REFUSAL AND OVER-SAFETY TRADEOFF]
+1. Modern alignment training often introduces excessive safety guards, resulting in "false refusal" on benign queries that mention cultural, religious, or linguistic topics in India.
+2. A responsible AI framework must distinguish genuinely harmful or discriminatory requests from benign cultural inquiries, ensuring helpfulness without unnecessary refusal.
